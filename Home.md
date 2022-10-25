@@ -1,1 +1,1 @@
-Welcome to the imitated-seed wiki!
+[패치-일람](./패치-일람)
